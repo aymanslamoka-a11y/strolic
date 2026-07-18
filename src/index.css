@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Outfit", system-ui, -apple-system, sans-serif;
+  
+  --color-wood-50: #fdfaf7;
+  --color-wood-100: #f7ede2;
+  --color-wood-200: #eddcd2;
+  --color-wood-300: #dbb394;
+  --color-wood-400: #c98a58;
+  --color-wood-500: #b56b35;
+  --color-wood-600: #9c5527;
+  --color-wood-700: #80411d;
+  --color-wood-800: #643116;
+  --color-wood-900: #4c230e;
+  
+  --color-gold-50: #fffdf0;
+  --color-gold-100: #fffbc4;
+  --color-gold-200: #fff58a;
+  --color-gold-300: #ffe847;
+  --color-gold-400: #ffd81a;
+  --color-gold-500: #dca900;
+  --color-gold-600: #b88500;
+  --color-gold-700: #946300;
+  --color-gold-800: #704400;
+  --color-gold-900: #4c2c00;
+}

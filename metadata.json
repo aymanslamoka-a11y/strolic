@@ -1,0 +1,8 @@
+{
+  "name": "Remix: STROLIK - Wood Decor \u0026 Furniture",
+  "description": "Premium handcrafted wooden decor, mirrors, shelves, consoles, and custom furniture from Kenitra, Morocco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
